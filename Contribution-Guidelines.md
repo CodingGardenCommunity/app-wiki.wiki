@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 This is a guide on how to contribute to the Coding Garden Commuity App. In here,
 you will find all the information about opening issues, pull requests, and
 getting involved. This is a beginner friendly project and all are welcome to
