@@ -1,4 +1,3 @@
-# Getting Involved
 If you are wondering how to get involved in the Coding Garden Community App then you are in the correct place! Below you will find all the links you'll need to find information, communicate, and collaborate on this project.
 
 ## Discord
