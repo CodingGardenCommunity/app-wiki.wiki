@@ -93,7 +93,7 @@ to contact a project owner.
 ## Code of Conduct
 
 Please refer to the full Coding Garden Code of Conduct for community guideline
-and rules. Basically, dont be a dick. :sparkles:
+and rules. Basically, don't be a jerk. :sparkles:
 
 ## Where to get help
 
