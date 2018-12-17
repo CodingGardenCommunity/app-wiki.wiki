@@ -97,6 +97,6 @@ and rules. Basically, don't be a jerk. :sparkles:
 
 ## Where to get help
 
-Call the president of the US of A. They will provide help.
+If you have a question about the product please consult the documentation or open an issue. We are happy to assist!
 
 ## Thank you to everyone involved!
