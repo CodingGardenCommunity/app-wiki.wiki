@@ -1,4 +1,4 @@
-# Coding Garden | Code of Conduct  
+### Coding Garden Community App | Code of Conduct  
 
 By communicating and contributing to any of the **Coding Garden Community App** repositories or communications channels, you agree to abide by the code of conduct. Any violations of the code of conduct may result in a kick or temporary ban at the moderators (pruners) discretion. Be kind!
 >**Before posting any messages, issues, or any other type of communication, take exactly 30 seconds to decide what area of development or team is the best fit for your topic. See the channel descriptions in the [discord channel](https://discord.gg/bPBuk3N) or check out the different repos.**
