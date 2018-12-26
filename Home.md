@@ -1,4 +1,5 @@
-## Welcome to the Coding Garden Community App wiki!
+## Welcome to the Coding Garden Community App wiki!  
+  
 *Here you will find all the information about the Coding Garden Community App*
 ---
 We are currently in the **planning** stages for the Community App.  
