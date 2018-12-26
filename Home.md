@@ -5,7 +5,7 @@ _Here you will find all the information about the Coding Garden Community App._
 We are currently in the **planning** stages for the Community App.  
 To get involved you can visit the Get Involved page [here](https://github.com/CodingGardenCommunity/app-wiki/wiki/Getting-Involved).  
   
-We welcome all who want to help! Please take a look at the [Contribution Guidelines](https://github.com/CodingGardenCommunity/app-wiki/wiki/Contribution-Guidelines) and our [Code of Conduct]() if interested in contributing.  
+We welcome all who want to help! Please take a look at the [Contribution Guidelines](https://github.com/CodingGardenCommunity/app-wiki/wiki/Contribution-Guidelines) and our [Code of Conduct](https://github.com/CodingGardenCommunity/app-wiki/wiki/Code-of-Conduct) if interested in contributing.  
 
 ### A Few Things To Note...
 - **Pull Requests** - Please use the provided Pull Request template when submitting new PR's. This ensures that code quality and standards are being implemented and tested properly.  
