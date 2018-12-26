@@ -17,7 +17,7 @@ By communicating and contributing to any of the **Coding Garden Community App** 
 If you believe someone is violating the code of conduct, we ask that you report it by contacting a moderator. Please include your name and a description of the incident, and we will get back to you ASAP.  
 Participants asked to stop any harassing behavior are expected to comply immediately. If a participant engages in harassing behavior, this may result in a kick or temporary ban at the moderators discretion. BE KIND!  
 ---
-*The **Coding Garden** is meant to be a safe haven for sprouting and growing developers or all shapes, sizes, and colors. All we ask of you is a mind that is open, willing, and eager to learn!
+*The **Coding Garden** is meant to be a safe haven for sprouting and growing developers of all shapes, sizes, and colors. All we ask of you is a mind that is open, willing, and eager to learn!
 Feel free to take a look at our [Frequently Asked Questions](link soon) section, or ask one of the members of our community directly.*  
   
 **Thank you and have fun!**
