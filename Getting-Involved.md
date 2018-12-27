@@ -20,17 +20,19 @@ Since this is an open source, community project all code will be available on Gi
 
 You can access the Github page [here](https://github.com/CodingGardenCommunity)
 
-## Wireframes
+## Techstack
+
+### Wireframes
 In development...
 
-## Frontend 
+### Frontend 
 This project's frontend is built using Vue-Native. You can check out the docs for Vue-Native [here](https://vue-native.io)
 
-## Backend 
+### Backend 
 This project's backend is built using the Express.js framework running on NodeJS. Learn more about Express.js [here](https://expressjs.com/) and NodeJS [here](https://nodejs.org/)
 
-## Database Management System
+### Database Management System
 This project's database is built using MongoDB, a NoSQL database. Take a closer look at the power of MongoDB [here](https://www.mongodb.com/)
 
-## Testing
+### Testing
 In development...
