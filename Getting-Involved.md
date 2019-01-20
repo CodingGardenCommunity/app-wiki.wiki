@@ -23,7 +23,7 @@ You can access the Github page [here](https://github.com/CodingGardenCommunity)
 ## Techstack
 
 ### Wireframes
-In development...
+This project's wire-framing tool of choice is Figma. You can check it out in your web browser or download to to your machine [here](https://www.figma.com/)
 
 ### Frontend 
 This project's frontend is built using Vue-Native. You can check out the docs for Vue-Native [here](https://vue-native.io)
