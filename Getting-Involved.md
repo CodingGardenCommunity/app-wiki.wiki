@@ -8,7 +8,7 @@ You can access the Discord Server [here](https://discord.gg/bPBuk3N)
 ## Trello
 For managing tasks and app progress we have chosen to use Trello, a free project management tool available on Windows, Mac, and in the browser.
 
-You can access the Trello Board [here](https://trello.com/invite/b/12OHMBYR/8e09fb695253b684ad666323391be54c/coding-garden-community-app)
+You can access the Trello Board [here](https://trello.com/b/12OHMBYR/coding-garden-community-app)
 
 ## Google Drive
 We will be using Google Drive for any assets we need to share, but also documents such as meeting minutes.
