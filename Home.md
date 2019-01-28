@@ -9,7 +9,7 @@ We are currently in the **planning** stages for the Community App. To get involv
 ### Technology Stack Summary
 | Dev Area  | Technology |
 | --------- | ---------- |
-| Frontend  | Vue-Native |
+| Frontend  | React-Native |
 | Webserver | Express.js |
 | Backend   | Node.js    |
 | Database  | MongoDB    |
