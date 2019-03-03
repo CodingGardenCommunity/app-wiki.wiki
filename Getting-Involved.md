@@ -26,7 +26,7 @@ You can access the Github page [here](https://github.com/CodingGardenCommunity)
 This project's wire-framing tool of choice is Figma. You can check it out in your web browser or download to to your machine [here](https://www.figma.com/)
 
 ### Frontend 
-This project's frontend is built using Vue-Native. You can check out the docs for Vue-Native [here](https://vue-native.io)
+This project's frontend is built using React-Native with expo-cli. You can check out the docs for React-Native [here](https://facebook.github.io/react-native/) and expo-cli [here](https://docs.expo.io/versions/latest/)
 
 ### Backend 
 This project's backend is built using the Express.js framework running on NodeJS. Learn more about Express.js [here](https://expressjs.com/) and NodeJS [here](https://nodejs.org/)
