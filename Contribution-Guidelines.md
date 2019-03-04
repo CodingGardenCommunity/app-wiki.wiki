@@ -7,6 +7,7 @@ Have fun and happy coding!
 
 ## Table of Contents
 
+- [Onboarding Videos](#onboarding-videos)
 - [Opening issues](#opening-issues)
 - [Documentation](#documentation)
 - [Submitting features](#submitting-features)
@@ -16,6 +17,9 @@ Have fun and happy coding!
 - [Code of Conduct](#code-of-conduct)
 - [Where to get help](#where-to-get-help)
 
+## Onboarding Videos
+
+See the playlist of videos here to learn about Agile, Scrum, Git Workflow, Feature Branches and Code Reviews: https://www.youtube.com/playlist?list=PLM_i0obccy3voD9_8ppocb5c8cZ6ndfA9
 
 ## Opening Issues
 
